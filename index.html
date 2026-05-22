@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=100%">
+		<title></title>
+		<style>
+			*{
+				margin: 0;
+				font-family:sans-serif;
+				box-sizing: border-box;
+			}
+			html{
+				scroll-behavior: smooth;
+			}
+			.top_nav{
+				padding:20px 60px;
+				background-color:#000000;
+				border-bottom:1px solid #ccc;
+				font-weight:bold;
+				color:#fdfff5;
+			}
+			.float_right{
+				float:right;
+			}
+			body{
+				background-color: #fdfff5;
+			}
+			.greeting{
+				display:block;
+				padding:20px;
+				background-color: #000000;
+				margin: 10px 0;
+			}
+			.greeting h1{
+				margin: 20px 10px;
+				padding:10px 80px;
+				color:#fdfff5;
+			}
+			.work{
+				background-color: #000000;
+				margin:10px;
+				padding:20px 15px;
+				font-weight: 90px;
+				border-radius: 12px;
+				color:#fdfff5 ;
+			}
+			.work:hover{
+				transform: translate(20px);
+				transition: 1s linear;
+				opacity: 9;
+			}
+			.image{
+				width:100%;
+				hight:550px;
+				object-fit: cover;
+				border-radius: 12px;
+			}
+			.margin:hover{
+				transform: translate(-10px);
+				transition: 1s linear;
+				opacity: 9;
+			}
+			.featured{
+				background-color: #505081;
+				margin: 10px 0;
+			}
+			.featured h3{
+				color:#fdfff5;
+				padding: 20px 30px;
+				font-size: 35px;
+			}
+			.parent{
+				display:grid;
+				grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+				gap:5px;
+			}
+			.child{
+				padding:0 30px;
+			}
+			.child h4{
+				color:#000000;
+				padding: 10px 0;
+			}
+			.child p{
+				color:#CBD5E1;
+				line-height: 25px;
+			}
+			.about{
+				background-color: #000000;
+				margin: 10px 0;
+			}
+			.about h3{
+				color:#fdfff5;
+				padding: 20px 30px;
+				font-size: 35px;
+			}
+			.image_1{
+				width:100%;
+				hight:550px;
+				object-fit: cover;
+				border-radius: 12px;
+				margin: 0 20px;
+			}
+			.me{
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+				gap:20px;
+			}
+			.introduction{
+				color:#CBD5E1;
+				line-height: 25px;
+				padding: 0 30px;
+			}
+			.together{
+				background-color: #fdfff5;
+				margin: 20px 40px;
+				border-radius: 12px;
+				padding:10px 0;
+			}
+			.together h1{
+				color:#000000;
+			}
+			.together h2{
+				color:#000000;
+			}
+			.together button{
+				background-color: #000000;
+				margin:10px;
+				padding:20px 15px;
+				font-weight: 90px;
+				border-radius: 12px;
+				color: #fdfff5;
+
+			}
+			.together button:hover{
+				color: #000000;
+				background-color: #fdfff5;
+
+			}
+		</style>
+	</head>
+	<body>
+		<nav class="top_nav">
+			<span>&#9776</span>
+			<span class="float_right">LOGO</span>
+		</nav>
+		<center>
+			<div class="greeting">
+				<h1>Hi there! My name is silas, welcome to my portfolio. I am glad you are here, feel free to explore my work and get in touch.</h1>
+				<h1>Developing modern, secure, and user-friendly website toilored for your needs</h1>
+				<button class="work">view my work</button>
+			</div>
+		</center>
+			<div class="featured">
+				<h3>Featured projects</h3>
+				<div class="parent">
+					<div class="child">
+						<img src="booking.png" alt="booking page" class="image">
+						<h4>Booking page</h4>
+						<p>This project demonstrate my ability to create responsive and interactive web interface with functional booking features and modern UI design</p>
+					</div>
+					<div class="child">
+						<img src="e-commerce.png" alt="e-commerce page" class="image">
+						<h4>E-commerce page</h4>
+						<p>A stylish and user-friendly e-commerce interface created to enhance customer engagement and simplify online purchasing.</p>
+					</div>
+					<div class="child">
+						<img src="trading.png" alt="trading page" class="image">
+						<h4>Broker's page</h4>
+						<p>A responsive broker webpage created to showcase financial services, market insight, and user-friendly navigations.</p>
+					</div>
+				</div>
+			</div>
+			<div class="about">
+				<h3>About me</h3>
+				<div class="me">
+					<div class="a-child">
+						<img src="silo.jpg" alt="pictoral description of me" class="image_1">
+					</div>
+					<div class="introduction">
+						<P>Hello, i'm Silas, a passionate web developer with a strong interest in creating modern, responsive, and user-friendly websites. i enjoy turning ideas into functional digital experience through clean and efficient code</P><br />
+						<P> i have experience working with HTMLL, CSS, JavaScript, and other web technologies.As an engineering graduate, from the department of industrial and production engineering, and tech enthusiast, i enjoy solving problems, learning new skills, and buiding projects that improve my creativity and technical knowlegde.</P>
+					</div>
+				</div>
+			</div >
+			<center>
+				<div class="together">
+				<h1>Ready to work together?</h1>
+				<h2>Get in touch and let's create something amazing</h2>
+				<button>START A PROJECT</button>
+				</div>
+			</center>
+	</body>
+</html>

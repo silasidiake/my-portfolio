@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title></title>
+	</head>
+	<style>
+		*{
+			margin: 0;
+			font-family:sans-serif;
+			box-sizing: border-box;
+		}
+		.top_nav{
+				padding:20px 30px;
+				background-color:#000000;
+				border-bottom:1px solid #ccc;
+				font-weight:bold;
+				color:#ae81ff;
+			}
+			.float_right{
+				float:right;
+			}
+			body{
+				background-color: #fdfff5;
+			}
+		.services{
+			display:block;
+				padding:20px;
+				background-color: #000000;
+				margin: 10px 0;
+		}
+		.services h1{
+				margin: 20px 10px;
+				padding:10px 80px;
+				color:#ae81ff;
+		}
+		.services_c{
+			background-color: #111827;
+			margin: 10px 0;
+		}
+		.services_c h3{
+			color:#fdfff5;
+			padding: 20px 30px;
+			font-size: 35px;
+		}
+		.parent{
+			display:grid;
+			grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+			gap:10px;
+		}
+		.child{
+			background-color: #505081;
+			padding: 10px 30px;
+			border-radius: 8px;
+			margin: 10px 5px;
+		}
+		.child h4{
+			color:#000000;
+			padding: 10px 0;
+		}
+		.child p{
+			color:#CBD5E1;
+			line-height: 25px;
+		}
+		.specialized{
+			background-color: #0F172A;
+			margin: 10px 0;
+		}
+		.specialized h3{
+			color:#fdfff5;
+			padding: 20px 30px;
+			font-size: 35px;
+		}
+		.a-parent{
+			display:grid;
+			grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+			gap:5px;
+		}
+		.a-child{
+			background-color: #505081;
+			padding: 10px 30px;
+			border-radius: 8px;
+		}
+		.a-child h4{
+			color:#000000;
+			padding: 10px 0;
+		}
+		.a-child p, li{
+			color:#fdfff5;
+			line-height: 25px;
+		}
+	</style>
+	<body>
+		<nav class="top_nav">
+			<span>&#9776</span>
+			<span class="float_right">LOGO</span>
+		</nav>
+		<center>
+		<div class="services">
+			<h1>Services & expertise</h1>
+			<h1>What i can help you with</h1>
+		</div>
+		</center>
+		<div class="services_c">
+			<h3>Core services</h3>
+			<div class="parent">
+				<div class="child">
+					<h4>Website Design & Development</h4>
+					<P>Creating responsive, modern, and user-friendly website for businesses, brands, and individuals</P>
+				</div>
+				<div class="child">
+					<h4>Frontend & Backend Development</h4>
+					<p>Building interactive user interfaces and developing server-side functionality, databases, and web applications.</p>
+				</div>
+				<div class="child">
+					<h4>Website Maintenance & optimization</h4>
+					<p>Improving website speed, fixing bugs, updating content, enhancing security, and ensuring smooth performance across devices.</p>
+				</div>
+			</div>
+		</div>
+		<div class="specialized">
+			<h3>Specialized services</h3>
+			<div class="a-parent">
+				<div class="a-child">
+					<h4>Custom Website development</h4>
+					<P>Designing and developing unique tailored to a client's brand, goals, and business needs using modern web technologies</P>
+					<h4>Benefits to Clients</h4>
+					<ul>
+						<li>Creates a strong online presence</li>
+						<li>Improves user experience and customer engagement</li>
+						<li>Provides responsive access across mobile, tablet, and desktop devices</li>
+						<li>Help businesses stand out from competitors</li>
+					</ul>
+				</div>
+				<div class="a-child">
+					<h4>E-Commerce Development</h4>
+					<p>Building online stores with features such as product listings, shopping carts, payment integration, and order management systems.</p>
+					<h4>Benefits to Clients</h4>
+					<ul>
+						<li>Enable businesses  to sell product online 24/7</li>
+						<li>Expands customer reach beyound physical locations</li>
+						<li>Simplifies product and order management</li>
+						<li>Enhance customer convenience and shopping experience</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
