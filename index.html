@@ -2,7 +2,8 @@
 <html>
 	<head>
 		<meta name="viewport" content="width=device-width, initial-scale=100%">
-		<title></title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<title>HOME PAGE</title>
 		<style>
 			*{
 				margin: 0;
@@ -13,7 +14,7 @@
 				scroll-behavior: smooth;
 			}
 			.top_nav{
-				padding:20px 60px;
+				padding:20px 30px;
 				background-color:#000000;
 				border-bottom:1px solid #ccc;
 				font-weight:bold;
@@ -22,14 +23,71 @@
 			.float_right{
 				float:right;
 			}
+			.left_man{
+				width: 100%;
+				height: 180px;
+				background-color: #fdfff5;
+				display:none;
+				animation: dropDown .3s ease forwards;
+			}
+			.left_man a{
+				display: block;
+				text-decoration: none;
+				padding: 20px 30px;
+				color: #000000;
+
+			}
+			.left_man a:hover{
+				/*background-color:#1B98E00D;*/
+				color:#000000 ;
+				cursor: pointer;
+				border:2px solid #000000;
+			}
+			@keyframes dropDown{
+				from{
+					transform:translate(-0%,-100%);
+				}
+				to{
+					transform: translate(0, 0);
+				}
+			}
+			.buttom_nav{
+				display: none;
+			}
+			@media screen and (max-width: 800px){
+				.left_man{
+					display: none;
+				}
+				.top_nav{
+					display: none;
+				}
+				.buttom_nav{
+					display: grid;
+					grid-template-columns: repeat(3,1fr);
+					position: fixed;
+					bottom:0;
+					background: #fff;
+					border-top: 1px solid #ccc;
+					width:100%;
+					padding: 20px;
+				}
+				.nav_link a{
+					color:#333;
+					text-decoration: none;
+				}
+				.nav_link {
+					text-align: center;
+				}
+			}
+
 			body{
 				background-color: #fdfff5;
 			}
 			.greeting{
 				display:block;
-				padding:20px;
+				padding:20px 30px;
 				background-color: #000000;
-				margin: 10px 0;
+				/*margin: 10px 0;*/
 			}
 			.greeting h1{
 				margin: 20px 10px;
@@ -45,9 +103,9 @@
 				color:#fdfff5 ;
 			}
 			.work:hover{
-				transform: translate(20px);
-				transition: 1s linear;
-				opacity: 9;
+				cursor: pointer;
+				color:#000000;
+				background-color: #F8FAFC;
 			}
 			.image{
 				width:100%;
@@ -55,18 +113,18 @@
 				object-fit: cover;
 				border-radius: 12px;
 			}
-			.margin:hover{
-				transform: translate(-10px);
+			.image:hover{
+				transform: translate(+20px);
 				transition: 1s linear;
 				opacity: 9;
 			}
 			.featured{
-				background-color: #505081;
-				margin: 10px 0;
+				background-color: #8686AC;
+				/*margin: 10px 0;*/
 			}
 			.featured h3{
 				color:#fdfff5;
-				padding: 20px 30px;
+				padding: 10px 30px;
 				font-size: 35px;
 			}
 			.parent{
@@ -75,10 +133,13 @@
 				gap:5px;
 			}
 			.child{
-				padding:0 30px;
+				padding:20px 30px;
+				background-color: #505081;
+				border-radius: 10px;
+				margin: 10px 30px;
 			}
 			.child h4{
-				color:#000000;
+				color:#fdfff5;
 				padding: 10px 0;
 			}
 			.child p{
@@ -87,24 +148,18 @@
 			}
 			.about{
 				background-color: #000000;
-				margin: 10px 0;
+				/*margin: 10px 0;*/
 			}
 			.about h3{
 				color:#fdfff5;
 				padding: 20px 30px;
 				font-size: 35px;
 			}
-			.image_1{
-				width:100%;
-				hight:550px;
-				object-fit: cover;
-				border-radius: 12px;
-				margin: 0 20px;
-			}
 			.me{
 				display: grid;
 				grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
 				gap:20px;
+				margin: 0 30px;
 			}
 			.introduction{
 				color:#CBD5E1;
@@ -112,7 +167,7 @@
 				padding: 0 30px;
 			}
 			.together{
-				background-color: #fdfff5;
+				background-color: #1B98E00D;
 				margin: 20px 40px;
 				border-radius: 12px;
 				padding:10px 0;
@@ -137,18 +192,39 @@
 				background-color: #fdfff5;
 
 			}
+			.footer{
+				font-size: 13px;
+				padding: 15px;
+			}
+			
 		</style>
 	</head>
 	<body>
 		<nav class="top_nav">
-			<span>&#9776</span>
+			<button onclick="toggle_pop()">&#9776</button>
 			<span class="float_right">LOGO</span>
 		</nav>
+		<div class="left_man" id="popup">
+			<a href="index.html">HOME PAGE</a>
+			<a href="services.html">SERVICES PAGE</a>
+			<a href="contact.html">CONTACT PAGE</a>
+		</div>
+		<div class="buttom_nav">
+			<div class="nav_link"><a href="index.html"><i class="fa fa-home">
+				<p>HOME PAGE</p></i></a>
+			</div>
+			<div class="nav_link"><a href="services.html"><i class="fa fa-edit">
+				<p>SERVICES PAGE</p></i></a>
+			</div>
+			<div class="nav_link"><a href="contact.html"><i class="fa fa-envelope">
+				<p>CONTACT PAGE</p></i></a>
+			</div>
+		</div>
 		<center>
 			<div class="greeting">
 				<h1>Hi there! My name is silas, welcome to my portfolio. I am glad you are here, feel free to explore my work and get in touch.</h1>
 				<h1>Developing modern, secure, and user-friendly website toilored for your needs</h1>
-				<button class="work">view my work</button>
+				<button class="work">VIEW MY WORK</button>
 			</div>
 		</center>
 			<div class="featured">
@@ -175,7 +251,7 @@
 				<h3>About me</h3>
 				<div class="me">
 					<div class="a-child">
-						<img src="silo.jpg" alt="pictoral description of me" class="image_1">
+						<img src="silo.jpg" alt="pictoral description of me" class="image">
 					</div>
 					<div class="introduction">
 						<P>Hello, i'm Silas, a passionate web developer with a strong interest in creating modern, responsive, and user-friendly websites. i enjoy turning ideas into functional digital experience through clean and efficient code</P><br />
@@ -190,5 +266,21 @@
 				<button>START A PROJECT</button>
 				</div>
 			</center>
+			<div>
+				<footer class="footer">
+					<span>&copy; 2026 Idiake silas. ALL Rights Reserved</span>
+					<span style="float:right;">Socials </span>
+				</footer>
+			</div>
+			<script>
+				let popup = document.getElementById("popup");
+				function toggle_pop(){
+					if(popup.style.display === "none"){
+						popup.style.display = "block";
+					}else{
+						popup.style.display = "none";
+					}
+				}
+			</script>
 	</body>
 </html>

@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html>
 	<head>
-		<title></title>
+		<meta name="viewport" content="width=device-width, initial-scale=100%">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<title>SERVICES PAGE</title>
 	</head>
 	<style>
 		*{
@@ -10,32 +12,87 @@
 			box-sizing: border-box;
 		}
 		.top_nav{
-				padding:20px 30px;
-				background-color:#000000;
-				border-bottom:1px solid #ccc;
-				font-weight:bold;
-				color:#ae81ff;
+			padding:20px 30px;
+			background-color:#000000;
+			border-bottom:1px solid #ccc;
+			font-weight:bold;
+			color:#fdfff5;
+		}
+		.float_right{
+			float:right;
+		}
+		.left_man{
+			width: 100%;
+			height: 180px;
+			background-color: #fdfff5;
+			display:none;
+			animation: dropDown .3s ease forwards;
+		}
+		.left_man a{
+			display: block;
+			text-decoration: none;
+			padding: 20px 30px;
+			color: #000000;
+
+		}
+		.left_man a:hover{
+			/*background-color:#1B98E00D;*/
+			color:#000000 ;
+			cursor: pointer;
+			border:2px solid #000000;
+		}
+		@keyframes dropDown{
+			from{
+				transform:translate(-0%,-100%);
 			}
-			.float_right{
-				float:right;
+			to{
+				transform: translate(0, 0);
 			}
-			body{
-				background-color: #fdfff5;
+		}
+		.buttom_nav{
+			display: none;
+		}
+		@media screen and (max-width: 800px){
+			.left_man{
+				display: none;
 			}
+			.top_nav{
+				display: none;
+			}
+			.buttom_nav{
+				display: grid;
+				grid-template-columns: repeat(3,1fr);
+				position: fixed;
+				bottom:0;
+				background: #fff;
+				border-top: 1px solid #ccc;
+				width:100%;
+				padding: 20px;
+			}
+			.nav_link a{
+				color:#333;
+				text-decoration: none;
+			}
+			.nav_link {
+				text-align: center;
+			}
+		}
+		body{
+			background-color: #fdfff5;
+		}
 		.services{
 			display:block;
-				padding:20px;
-				background-color: #000000;
-				margin: 10px 0;
+			padding:20px;
+			background-color: #000000;
 		}
 		.services h1{
 				margin: 20px 10px;
 				padding:10px 80px;
-				color:#ae81ff;
+				color:#fdfff5;
 		}
 		.services_c{
-			background-color: #111827;
-			margin: 10px 0;
+			background-color: #8686AC;
+			/*margin: 10px 0;*/
 		}
 		.services_c h3{
 			color:#fdfff5;
@@ -51,10 +108,10 @@
 			background-color: #505081;
 			padding: 10px 30px;
 			border-radius: 8px;
-			margin: 10px 5px;
+			margin: 10px 30px;
 		}
 		.child h4{
-			color:#000000;
+			color:#fdfff5;
 			padding: 10px 0;
 		}
 		.child p{
@@ -62,8 +119,8 @@
 			line-height: 25px;
 		}
 		.specialized{
-			background-color: #0F172A;
-			margin: 10px 0;
+			background-color: #000000;
+			/*margin: 10px 0;*/
 		}
 		.specialized h3{
 			color:#fdfff5;
@@ -79,21 +136,96 @@
 			background-color: #505081;
 			padding: 10px 30px;
 			border-radius: 8px;
+			margin: 10px 30px;
 		}
 		.a-child h4{
-			color:#000000;
+			color:#fdfff5;
 			padding: 10px 0;
 		}
 		.a-child p, li{
-			color:#fdfff5;
+			color:#CBD5E1;
 			line-height: 25px;
+		}
+		.work{
+			background-color: #8686AC;
+		}
+		.work h3{
+			color:#fdfff5;
+			padding: 20px 30px;
+			font-size: 35px;
+		}
+		.p-work{
+			display:grid;
+			grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+			gap:10px;
+		}
+		.a-work{
+			background-color: #505081;
+			padding: 10px 30px;
+			border-radius: 8px;
+			margin: 10px 30px;
+		}
+		.a-work h4{
+			color:#fdfff5;
+			padding: 10px 0;
+		}
+		.a-work p{
+			color:#CBD5E1;
+			line-height: 25px;
+
+		}
+		.call{
+			background-color: #1B98E00D;
+			margin: 20px 40px;
+			border-radius: 12px;
+			padding:10px 0;
+		}
+		.call h1{
+			color:#000000;
+		}
+		.call h2{
+			color:#000000;
+		}
+		.call button{
+			background-color: #000000;
+			margin:10px;
+			padding:20px 15px;
+			font-weight: 90px;
+			border-radius: 12px;
+			color: #fdfff5;
+
+		}
+		.call button:hover{
+			color: #000000;
+			background-color: #fdfff5;
+
+		}
+		.footer{
+			font-size: 13px;
+			padding: 15px;
 		}
 	</style>
 	<body>
 		<nav class="top_nav">
-			<span>&#9776</span>
+			<button onclick="toggle_pop()">&#9776</button>
 			<span class="float_right">LOGO</span>
 		</nav>
+		<div class="left_man" id="popup">
+			<a href="index.html">HOME PAGE</a>
+			<a href="services.html">SERVICES PAGE</a>
+			<a href="contact.html">CONTACT PAGE</a>
+		</div>
+		<div class="buttom_nav">
+			<div class="nav_link"><a href="index.html"><i class="fa fa-home">
+				<p>HOME PAGE</p></i></a>
+			</div>
+			<div class="nav_link"><a href="services.html"><i class="fa fa-edit">
+				<p>SERVICES PAGE</p></i></a>
+			</div>
+			<div class="nav_link"><a href="contact.html"><i class="fa fa-envelope">
+				<p>CONTACT PAGE</p></i></a>
+			</div>
+		</div>
 		<center>
 		<div class="services">
 			<h1>Services & expertise</h1>
@@ -144,5 +276,45 @@
 				</div>
 			</div>
 		</div>
+		<div class="work">
+			<h3>How i work</h3>
+			<div class="p-work">
+				<div class="a-work">
+					<h4>Discovery</h4>
+					<P>Understand client goals, business needs, and project requirement.</P>
+				</div>
+				<div class="a-work">
+					<h4>Strategy</h4>
+					<p>Plaining the design approach, development process, and project timeline.</p>
+				</div>
+				<div class="a-work">
+					<h4>Execution</h4>
+					<p>Building responsive, functional, and user-friendly solutions that deliver results.</p>
+				</div>
+			</div>
+		</div>
+		<center>
+			<div class="call">
+				<h1>Let's discuss your project</h1>
+				<h2>Get a free consultation to determine the best approach</h2>
+				<button>SCHEDULE CALL</button>
+			</div>
+		</center>
+		<div>
+			<footer class="footer">
+				<span>&copy; 2026 Idiake silas. ALL Rights Reserved</span>
+				<span style="float:right;">Socials </span>
+			</footer>
+		</div>
+		<script>
+				let popup = document.getElementById("popup");
+				function toggle_pop(){
+					if(popup.style.display === "none"){
+						popup.style.display = "block";
+					}else{
+						popup.style.display = "none";
+					}
+				}
+			</script>
 	</body>
 </html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=100%">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<title>CONTACT PAGE</title>
+	</head>
+	<style>
+		*{
+			margin: 0;
+			font-family: sans-serif;
+			box-sizing: border-box;
+		}
+		.top_nav{
+				padding:20px 30px;
+				background-color:#000000;
+				border-bottom:1px solid #ccc;
+				font-weight:bold;
+				color:#fdfff5;
+			}
+			.float_right{
+				float:right;
+			}
+			.left_man{
+				width: 100%;
+				height: 180px;
+				background-color: #fdfff5;
+				display:none;
+				animation: dropDown .3s ease forwards;
+			}
+			.left_man a{
+				display: block;
+				text-decoration: none;
+				padding: 20px 30px;
+				color: #000000;
+
+			}
+			.left_man a:hover{
+				/*background-color:#1B98E00D;*/
+				color:#000000 ;
+				cursor: pointer;
+				border:2px solid #000000;
+			}
+			@keyframes dropDown{
+				from{
+					transform:translate(-0%,-100%);
+				}
+				to{
+					transform: translate(0, 0);
+				}
+			}
+			.buttom_nav{
+				display: none;
+			}
+			@media screen and (max-width: 800px){
+				.left_man{
+					display: none;
+				}
+				.top_nav{
+					display: none;
+				}
+				.buttom_nav{
+					display: grid;
+					grid-template-columns: repeat(3,1fr);
+					position: fixed;
+					bottom:0;
+					background: #fff;
+					border-top: 1px solid #ccc;
+					width:100%;
+					padding: 20px;
+				}
+				.nav_link a{
+					color:#333;
+					text-decoration: none;
+				}
+				.nav_link {
+					text-align: center;
+				}
+			}
+			body{
+				background-color: #fdfff5;
+			}
+			.touch{
+				background-color: #000000;
+				padding: 20px;
+			}
+			.touch h1{
+				color:#fdfff5;
+				padding: 10px 80px;
+			}
+			.form {
+				background-color: #8686AC;
+				padding: 20px;
+			}
+			.form h3{
+				color:#fdfff5;
+				padding: 20px 30px;
+				font-size: 35px;
+			}
+			.label{
+				float: left;
+				/*padding: 5px 30px;
+				/*margin: 0 20px;*/
+				color:#fdfff5;
+			}
+			.input{
+				display: block;
+				width: 100%;
+				padding: 20px 30px;
+				margin: 10px 0;
+				border-radius: 10px;
+			}
+			.text{
+				padding: 50px 30px;
+				width: 100%;
+				border-radius: 10px;
+			}
+			.button{
+				/*margin: 30px 30px;*/
+				padding:20px 30px;
+				border-radius: 10px;
+				background-color: #505081;
+				color:#fdfff5;
+			}
+			.button:hover{
+				color:black;
+				background-color:#fdfff5;
+				cursor: pointer;
+			}
+			.other{
+				background-color:#000000 ;
+			}
+			.other h3{
+				color:#fdfff5;
+				padding: 20px 30px;
+				font-size: 35px;
+			}
+			.parent{
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+				gap: 20px;
+			}
+			.child{
+				background-color: #505081;
+				padding: 10px 30px;
+				border-radius: 8px;
+				margin: 10px 30px;
+				line-height: 35px;
+			}
+			.child h4{
+				color:#fdfff5;
+				padding: 10px 0;
+			}
+			.child p{
+				color:#CBD5E1;
+			}
+			.response{
+				background-color: #1B98E00D;
+				margin: 20px 40px;
+				border-radius: 12px;
+				padding:20px;
+				line-height: 40px; 
+
+			}
+			.footer{
+				font-size: 13px;
+				padding: 15px;
+			}
+	</style>
+	<body>
+		<div class="top_nav">
+			<button onclick="toggle_pop()">&#9776</button>
+			<span class="float_right">LOGO</span>
+		</div>
+		<div class="left_man" id="popup">
+			<a href="index.html">HOME PAGE</a>
+			<a href="services.html">SERVICES PAGE</a>
+			<a href="contact.html">CONTACT PAGE</a>
+		</div>
+		<div class="buttom_nav">
+			<div class="nav_link"><a href="index.html"><i class="fa fa-home">
+				<p>HOME PAGE</p></i></a>
+			</div>
+			<div class="nav_link"><a href="services.html"><i class="fa fa-edit">
+				<p>SERVICES PAGE</p></i></a>
+			</div>
+			<div class="nav_link"><a href="contact.html"><i class="fa fa-envelope">
+				<p>CONTACT PAGE</p></i></a>
+			</div>
+		</div>
+		<center>
+			<div class="touch">
+				<h1>Get in touch</h1>
+				<h1>Have a project in mind? Let's talk about it</h1>
+			</div>
+		</center>
+		<div class="form">
+			<h3>Send a message</h3>
+			<label class="label" for="full name">Full name</label>
+			<input class="input" type="username" >
+			<label class="label" for="Email address">Email address</label>
+			<input class="input" type="Email address">
+			<label class="label" for="subject">Subject</label>
+			<input class="input" type="text">
+			<label class="label" for="Message">Message</label>
+			<textarea class="text input"></textarea>
+			<button class="button">Send message</button>
+		</div>
+		<div class="other">
+			<h3>Other way to reach me</h3>
+			<div class="parent">
+				<div class=child>
+					<h4>Email</h4>
+					<p>silo@gmail.com<br />response within 24 hours</p>
+				</div>
+				<div class="child">
+					<h4>Phone</h4>
+					<p>+2348102767248<br /> Monday-Friday <br>9am-5pm WAST.</p>
+				</div>
+				<div class="child">
+					<h4>Socials</h4>
+					<p>Instagram,Twitter,Linkedin<br>for daily updates</p>
+				</div>
+			</div>
+		</div>
+		<div class="response">
+			<h1>Typically response within 24 hours</h1>
+			<h3>For urgent matters, please message on whatsapp or any social media.</h3>
+		</div>
+		<div>
+			<footer class="footer">
+				<span>&copy; 2026 Idiake silas. ALL Rights Reserved</span>
+				<span style="float:right;">Socials </span>
+			</footer>
+		</div>
+		<script>
+				let popup = document.getElementById("popup");
+				function toggle_pop(){
+					if(popup.style.display === "none"){
+						popup.style.display = "block";
+					}else{
+						popup.style.display = "none";
+					}
+				}
+			</script>
+	</body>
+</html>
